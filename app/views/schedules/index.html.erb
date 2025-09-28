@@ -1,0 +1,31 @@
+<h3>ユーザー情報一覧</h3>
+
+<table>
+　<thead>
+    <tr>
+      <th>ID</th>
+      <th>タイトル</th>
+      <th>開始日</th>
+      <th>終了日</th>
+      <th>終日</th>
+      <th>更新日時</th>
+      <th>操作</th>
+     </tr>
+  </thead>
+
+ <tbody>
+  <% @users.each do |user| %>
+     <tr>
+        <td><%= user.id %></td>
+        <td><%= user.name %></td>
+        <td><%= user.email %></td>
+        <td><%= user.age %></td>
+        <td><%= user.introduction %></td>
+        <td><%= user.updated_at %></td>
+        <td><%= user.created_at %></td>
+    </tr>
+  <% end %>
+ </tbody>
+</table>
+
+<p><%= link_to "予定新規追加", :new_user %></p>
